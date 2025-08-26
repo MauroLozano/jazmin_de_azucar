@@ -1,0 +1,9 @@
+footer{
+    height: 5rem;
+    background-color: #262117;
+    width: 100%;
+    color: #F2E5D5;
+    display: grid;
+    place-items: center;
+    margin-top: auto;
+}

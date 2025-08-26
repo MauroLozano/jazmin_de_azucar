@@ -1,0 +1,19 @@
+{
+  "name": "bundler",
+  "version": "",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "build": "webpack --config webpack.config.mjs --mode production",
+    "watch": "webpack --config webpack.config.mjs --watch"
+  },
+  "dependencies": {
+    "css-loader": "^7.1.2",
+    "mini-css-extract-plugin": "^2.9.4",
+    "webpack": "^5.101.3"
+  },
+  "devDependencies": {
+    "webpack-cli": "^6.0.1"
+  }
+}

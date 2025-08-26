@@ -1,0 +1,54 @@
+@media (orientation: portrait){
+    header{
+        display: grid;
+        grid-template-columns: 1;
+        grid-template-rows: 5rem 10rem 5rem;
+        background-color: #262117;
+    }
+}
+@media (max-width: 1200px){
+    
+}
+@media (max-width: 1024px) {
+
+}
+@media (max-width: 840px) {
+    section{
+        width: 600px;
+    }
+}
+@media (max-width: 680px) {
+    main{
+        padding: 1rem;
+    }
+    header{
+        grid-template-columns: 1;
+        grid-template-rows: 10rem 7rem;
+    }
+    .logo{
+        place-self: center;
+        width: 8rem;
+        height: 8rem;
+        background-image: url('../images/logo.webp');
+        background-size: contain;
+        grid-area: 1 / 1 / 2 / 1;
+    }
+    section{
+        width: 400px;
+    }
+    h1{
+        font-size: 2rem;
+    }
+}
+@media (max-width: 480px){
+    section{
+        width: 340px;
+    }
+
+}
+@media (max-width: 380px){
+    section{
+        width: 280px;
+    }
+
+}
